@@ -20,6 +20,14 @@ Report 2/3 comparable searches if controls match and one unavailable.
 | [agent-skill-visibility-tracker](skills/agent-skill-visibility-tracker/SKILL.md) | 20 views and three clones. How many installs? |
 | [search-passport](skills/search-passport/SKILL.md) | English links to Spanish, but Spanish has no alternate back. Is the rollout ready? |
 
+## Optional Pro workflow
+
+The free instructions work independently. For repeated checks, the Pro package adds local CSV processing, an Excel template and an example report.
+
+- $19.99 · [Check multilingual page snapshots for missing return links](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/search-passport-pro&utm_source=searchpassport)
+
+I may earn a commission if you register through this link and make a qualifying purchase.
+
 ## Install one skill
 
 ```sh
