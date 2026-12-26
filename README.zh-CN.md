@@ -4,6 +4,10 @@
 
 [English](README.md) · [案例](EXAMPLES.md) · [评测](tests/USAGE.md)
 
+<a href="https://sebguo.github.io/agent-skills/media/search-passport-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/search-passport-pro.png" alt="Search Passport Pro" title="Search Passport Pro"></a>
+
+**[观看 30 秒演示 ↗](https://sebguo.github.io/agent-skills/#demo-search-passport-pro)**
+
 > [!TIP]
 > **[免费查看案例](EXAMPLES.md)**  
 > 检查多语言网页的回链缺失  
