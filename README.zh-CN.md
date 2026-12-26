@@ -4,6 +4,11 @@
 
 [English](README.md) · [案例](EXAMPLES.md) · [评测](tests/USAGE.md)
 
+> [!TIP]
+> **[免费查看案例](EXAMPLES.md)**  
+> 检查多语言网页的回链缺失  
+> **[查看 Search Passport Pro · $19.99](https://www.agensi.io/skills/search-passport-pro?utm_source=gh_searchpassport_1)**
+
 > 两个市场搜到，一个明确无结果，一个超时，覆盖率怎么算？
 
 Report 2/3 comparable searches if controls match and one unavailable.
