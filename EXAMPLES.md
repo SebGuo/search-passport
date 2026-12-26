@@ -57,3 +57,8 @@ Installs unknown, preserve the two observed metrics.
 Flag the missing return link and retest the pair before accepting language routing.
 
 **Change one condition** — No country report is available. Leave regional reach unknown even after technical checks pass.
+
+> [!TIP]
+> **Need to repeat this with your own data?**  
+> Find missing return links across language versions  
+> **[View Search Passport Pro · $19.99](https://www.agensi.io/skills/search-passport-pro?utm_source=gh_searchpassport_example_end)**
