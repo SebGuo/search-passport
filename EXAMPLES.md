@@ -49,3 +49,11 @@ Match the command to the manifest and check both languages.
 Installs unknown, preserve the two observed metrics.
 
 **Change one condition** — Last week had zero views. Report absolute change and omit relative growth.
+
+## [search-passport](skills/search-passport/SKILL.md)
+
+> English links to Spanish, but Spanish has no alternate back. Is the rollout ready?
+
+Flag the missing return link and retest the pair before accepting language routing.
+
+**Change one condition** — No country report is available. Leave regional reach unknown even after technical checks pass.

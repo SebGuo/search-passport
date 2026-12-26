@@ -18,6 +18,7 @@ Report 2/3 comparable searches if controls match and one unavailable.
 | [ai-citation-auditor](skills/ai-citation-auditor/SKILL.md) | An AI answer names me but links to another analyst. Is that a citation for me? |
 | [github-discovery-engine](skills/github-discovery-engine/SKILL.md) | README uses an outdated skill slug. How should I improve discovery? |
 | [agent-skill-visibility-tracker](skills/agent-skill-visibility-tracker/SKILL.md) | 20 views and three clones. How many installs? |
+| [search-passport](skills/search-passport/SKILL.md) | English links to Spanish, but Spanish has no alternate back. Is the rollout ready? |
 
 ## Install one skill
 

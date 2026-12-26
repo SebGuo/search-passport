@@ -15,7 +15,7 @@ def read(path):
 rows = read("tests/routes.json")
 index = {row["skill"]: row for row in rows}
 names = {p.name for p in (root / "skills").iterdir() if p.is_dir()}
-require(len(rows) == len(names) == 6 and set(index) == names, "inventory mismatch")
+require(len(rows) == len(names) == 7 and set(index) == names, "inventory mismatch")
 for name, row in index.items():
     file = root / "skills" / name / "SKILL.md"
     head, body = file.read_text(encoding="utf-8").split("\n---\n", 1)

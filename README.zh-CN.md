@@ -18,6 +18,7 @@ Report 2/3 comparable searches if controls match and one unavailable.
 | [ai-citation-auditor](skills/ai-citation-auditor/SKILL.md) | AI 提到我却链接到同名分析师，算有效引用吗？ |
 | [github-discovery-engine](skills/github-discovery-engine/SKILL.md) | 安装命令的技能名过期了，如何修复仓库入口？ |
 | [agent-skill-visibility-tracker](skills/agent-skill-visibility-tracker/SKILL.md) | 20 次浏览和 3 次克隆，有多少安装？ |
+| [search-passport](skills/search-passport/SKILL.md) | 英文页指向西语页，西语页未回链，能通过多语验收吗？ |
 
 ## 单独安装
 

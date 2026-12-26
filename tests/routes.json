@@ -66,9 +66,21 @@
     "expected": "Installs unknown, preserve the two observed metrics.",
     "boundary": "Last week had zero views.",
     "boundary_expected": "Report absolute change and omit relative growth.",
+    "reject": "English links to Spanish, but Spanish has no alternate back. Is the rollout ready?",
+    "reject_zh": "英文页指向西语页，西语页未回链，能通过多语验收吗？",
+    "route_instead": "search-passport",
+    "sha256": "407d7961396f08dff98f71b80c6d0581cf65f14d36d29c2bbd33dd25d56e7066"
+  },
+  {
+    "skill": "search-passport",
+    "accept": "English links to Spanish, but Spanish has no alternate back. Is the rollout ready?",
+    "accept_zh": "英文页指向西语页，西语页未回链，能通过多语验收吗？",
+    "expected": "Flag the missing return link and retest the pair before accepting language routing.",
+    "boundary": "No country report is available.",
+    "boundary_expected": "Leave regional reach unknown even after technical checks pass.",
     "reject": "Two markets returned my page, one showed zero results and one timed out. What is coverage?",
     "reject_zh": "两个市场搜到，一个明确无结果，一个超时，覆盖率怎么算？",
     "route_instead": "global-search-radar",
-    "sha256": "407d7961396f08dff98f71b80c6d0581cf65f14d36d29c2bbd33dd25d56e7066"
+    "sha256": "f01d7d97cf3faa48e8df1391f0b1d6b3996fbec4b5e178247de965f16e597dae"
   }
 ]
