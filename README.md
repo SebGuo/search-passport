@@ -4,6 +4,10 @@
 
 [简体中文](README.zh-CN.md) · [Examples](EXAMPLES.md) · [Test guide](tests/USAGE.md)
 
+<a href="https://sebguo.github.io/agent-skills/media/search-passport-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/search-passport-pro.png" alt="Search Passport Pro" title="Search Passport Pro"></a>
+
+**[Watch 30s demos ↗](https://sebguo.github.io/agent-skills/#demo-search-passport-pro)**
+
 > [!TIP]
 > **[Try the free example](EXAMPLES.md)**  
 > Find missing return links across language versions  
