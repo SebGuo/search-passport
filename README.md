@@ -4,6 +4,11 @@
 
 [简体中文](README.zh-CN.md) · [Examples](EXAMPLES.md) · [Test guide](tests/USAGE.md)
 
+> [!TIP]
+> **[Try the free example](EXAMPLES.md)**  
+> Find missing return links across language versions  
+> **[View Search Passport Pro · $19.99](https://www.agensi.io/skills/search-passport-pro?utm_source=gh_searchpassport_0)**
+
 > Two markets returned my page, one showed zero results and one timed out. What is coverage?
 
 Report 2/3 comparable searches if controls match and one unavailable.
@@ -20,13 +25,7 @@ Report 2/3 comparable searches if controls match and one unavailable.
 | [agent-skill-visibility-tracker](skills/agent-skill-visibility-tracker/SKILL.md) | 20 views and three clones. How many installs? |
 | [search-passport](skills/search-passport/SKILL.md) | English links to Spanish, but Spanish has no alternate back. Is the rollout ready? |
 
-## Optional Pro workflow
-
-The free instructions work independently. For repeated checks, the Pro package adds local CSV processing, an Excel template and an example report.
-
-- $19.99 · [Check multilingual page snapshots for missing return links](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/search-passport-pro&utm_source=searchpassport)
-
-I may earn a commission if you register through this link and make a qualifying purchase.
+**[Find missing return links across language versions · $19.99](https://www.agensi.io/skills/search-passport-pro?utm_source=gh_searchpassport_0_example)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
 
 ## Install one skill
 
