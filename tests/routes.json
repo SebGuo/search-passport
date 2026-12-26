@@ -1,0 +1,74 @@
+[
+  {
+    "skill": "global-search-radar",
+    "accept": "Two markets returned my page, one showed zero results and one timed out. What is coverage?",
+    "accept_zh": "两个市场搜到，一个明确无结果，一个超时，覆盖率怎么算？",
+    "expected": "Report 2/3 comparable searches if controls match and one unavailable.",
+    "boundary": "Device and language also changed.",
+    "boundary_expected": "Separate the samples and withhold a geographic conclusion.",
+    "reject": "Can two identical biographies confirm a sameAs link?",
+    "reject_zh": "两份相同简介能确认同名者链接吗？",
+    "route_instead": "personal-entity-builder",
+    "sha256": "fba45dec0dbfd7137a5c8b9ff5b171e54a7694014ce8c7b22d018fa623b7ac00"
+  },
+  {
+    "skill": "personal-entity-builder",
+    "accept": "Can two identical biographies confirm a sameAs link?",
+    "accept_zh": "两份相同简介能确认同名者链接吗？",
+    "expected": "Count a shared biography once and seek an independent identifier.",
+    "boundary": "The only second source is private.",
+    "boundary_expected": "Omit the disputed link from public markup.",
+    "reject": "Target product operations with a marketing title and documented rollout work.",
+    "reject_zh": "营销经理做过产品推广，如何匹配产品运营搜索？",
+    "route_instead": "recruiter-search-optimiser",
+    "sha256": "916ea598b2d08c277ef7ba3978f8cc79d23297c7aaa8f616d3267d7406038e18"
+  },
+  {
+    "skill": "recruiter-search-optimiser",
+    "accept": "Target product operations with a marketing title and documented rollout work.",
+    "accept_zh": "营销经理做过产品推广，如何匹配产品运营搜索？",
+    "expected": "Show rollout evidence on a relevant page and retain the actual title.",
+    "boundary": "The target requires an unverified language.",
+    "boundary_expected": "Exclude the unsupported proficiency.",
+    "reject": "An AI answer names me but links to another analyst. Is that a citation for me?",
+    "reject_zh": "AI 提到我却链接到同名分析师，算有效引用吗？",
+    "route_instead": "ai-citation-auditor",
+    "sha256": "fc9611ed028baca8c3055bc7fb988143d66126e05384fbb87cc31889eb85db52"
+  },
+  {
+    "skill": "ai-citation-auditor",
+    "accept": "An AI answer names me but links to another analyst. Is that a citation for me?",
+    "accept_zh": "AI 提到我却链接到同名分析师，算有效引用吗？",
+    "expected": "Record a mention and a mismatched source, zero verified target citations.",
+    "boundary": "Only a cropped screenshot without links is available.",
+    "boundary_expected": "Leave the destination unverified.",
+    "reject": "README uses an outdated skill slug. How should I improve discovery?",
+    "reject_zh": "安装命令的技能名过期了，如何修复仓库入口？",
+    "route_instead": "github-discovery-engine",
+    "sha256": "965b9113bb9a8461b8b2a81b3d8cdabed1523cf3abc55807881e1fcac74b56f4"
+  },
+  {
+    "skill": "github-discovery-engine",
+    "accept": "README uses an outdated skill slug. How should I improve discovery?",
+    "accept_zh": "安装命令的技能名过期了，如何修复仓库入口？",
+    "expected": "Match the command to the manifest and check both languages.",
+    "boundary": "Only the default branch has the new name.",
+    "boundary_expected": "Distinguish the tagged release from main.",
+    "reject": "20 views and three clones. How many installs?",
+    "reject_zh": "20 次浏览和 3 次克隆，有多少安装？",
+    "route_instead": "agent-skill-visibility-tracker",
+    "sha256": "2ddb0d64b383ac5c201133d8313757a7f6dbc4c0ffb97e3e54c92b804f8b5e0f"
+  },
+  {
+    "skill": "agent-skill-visibility-tracker",
+    "accept": "20 views and three clones. How many installs?",
+    "accept_zh": "20 次浏览和 3 次克隆，有多少安装？",
+    "expected": "Installs unknown, preserve the two observed metrics.",
+    "boundary": "Last week had zero views.",
+    "boundary_expected": "Report absolute change and omit relative growth.",
+    "reject": "Two markets returned my page, one showed zero results and one timed out. What is coverage?",
+    "reject_zh": "两个市场搜到，一个明确无结果，一个超时，覆盖率怎么算？",
+    "route_instead": "global-search-radar",
+    "sha256": "407d7961396f08dff98f71b80c6d0581cf65f14d36d29c2bbd33dd25d56e7066"
+  }
+]
