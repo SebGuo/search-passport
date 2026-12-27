@@ -11,7 +11,7 @@
 > [!TIP]
 > **[免费查看案例](EXAMPLES.md)**  
 > 检查多语言网页的回链缺失  
-> **[查看 Search Passport Pro · $19.99](https://www.agensi.io/skills/search-passport-pro?utm_source=gh_searchpassport_1)**
+> **[查看 Search Passport Pro · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/search-passport-pro&utm_source=gh_seo_zh_search1)**
 
 > 两个市场搜到，一个明确无结果，一个超时，覆盖率怎么算？
 
@@ -38,3 +38,5 @@ npx skills add SebGuo/search-passport --skill global-search-radar
 按上表替换技能名。也可将目标目录复制到项目的 `.agents/skills/`，在新会话中用脱敏数据测试。运行 `python3 tests/check.py` 检查文件，实际回答需单独评测。
 
 [Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)
+
+我销售这些工具，通过推广链接完成符合条件的购买时，我可能获得佣金。
