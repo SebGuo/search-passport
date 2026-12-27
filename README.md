@@ -11,7 +11,7 @@
 > [!TIP]
 > **[Try the free example](EXAMPLES.md)**  
 > Find missing return links across language versions  
-> **[View Search Passport Pro · $19.99](https://www.agensi.io/skills/search-passport-pro?utm_source=gh_searchpassport_0)**
+> **[View Search Passport Pro · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/search-passport-pro&utm_source=gh_seo_en_search1)**
 
 > Two markets returned my page, one showed zero results and one timed out. What is coverage?
 
@@ -29,7 +29,7 @@ Report 2/3 comparable searches if controls match and one unavailable.
 | [agent-skill-visibility-tracker](skills/agent-skill-visibility-tracker/SKILL.md) | 20 views and three clones. How many installs? |
 | [search-passport](skills/search-passport/SKILL.md) | English links to Spanish, but Spanish has no alternate back. Is the rollout ready? |
 
-**[Find missing return links across language versions · $19.99](https://www.agensi.io/skills/search-passport-pro?utm_source=gh_searchpassport_0_example)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
+**[Find missing return links across language versions · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/search-passport-pro&utm_source=gh_seo_en_search2)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
 
 ## Install one skill
 
@@ -40,3 +40,5 @@ npx skills add SebGuo/search-passport --skill global-search-radar
 Replace the slug with any linked name. Alternatively, copy its folder into `.agents/skills/` and start a fresh session with redacted input. Run `python3 tests/check.py` to verify files. Grade agent responses separately.
 
 [Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)
+
+I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
