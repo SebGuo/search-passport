@@ -32,7 +32,7 @@ Report 2/3 comparable searches if controls match and one unavailable.
 ## 单独安装
 
 ```sh
-npx skills add SebGuo/search-passport --skill global-search-radar
+npx skills add SebGuo/search-passport --skill search-passport
 ```
 
 按上表替换技能名。也可将目标目录复制到项目的 `.agents/skills/`，在新会话中用脱敏数据测试。运行 `python3 tests/check.py` 检查文件，实际回答需单独评测。
@@ -40,3 +40,7 @@ npx skills add SebGuo/search-passport --skill global-search-radar
 [Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)
 
 我销售这些工具，通过推广链接完成符合条件的购买时，我可能获得佣金。
+
+## 免费版许可
+
+[免费版 search-passport 说明文件](skills/search-passport/SKILL.md) 采用 [Mozilla Public License 2.0](skills/search-passport/LICENSE)。本次授权仅适用于该文件，不包括 Pro 产品、其他技能及未附许可声明的历史版本。

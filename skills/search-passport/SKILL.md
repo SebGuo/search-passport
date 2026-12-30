@@ -1,30 +1,26 @@
 ---
 name: search-passport
-description: "Plan a multilingual website release across markets. Use for international launch acceptance, hreflang matrices and prioritising indexing fixes across locales."
+description: "Check whether localized pages identify each other correctly through hreflang declarations. Use for a multilingual launch review with HTML excerpts, sitemap entries or recorded responses."
 ---
 
-# Search Passport
+# Search Passport • Language links
 
-## Define the release
+Work from the pages and annotations the user provides. Ask for the final public URLs, intended language or regional codes and one comparable set of pages, such as the same article in three languages. Do not fetch a site or change its settings. For a question about market coverage from search results, use global-search-radar instead.
 
-Ask for authorised public URLs, priority markets and the query that should lead to each page. Choose a control market and one unchanged branded query. Treat each language variant as a separate destination. For a single ranking observation use a market comparison instead of this release plan.
+## Make a map
 
-## Build the acceptance matrix
+Give each page a row. Across the columns put every intended locale. Enter the absolute destination declared for each locale, keeping the original path and query intact. Identify whether the evidence is HTML, a response header or a sitemap. Record incomplete evidence as unknown. Do not treat a navigation menu or a canonical tag as an alternate declaration.
 
-1. Record market, language, target, status, canonical, index directive, sitemap presence, inbound link and reciprocal hreflang, including self. Check that the destination is equivalent and reachable. Avoid forcing every translated page to the English canonical.
+1. On each row, check that the page includes itself under its own language tag. Check language and optional region codes against the intended audience. An optional x-default entry can handle unmatched visitors.
+2. For every directed link from page A to page B, inspect B's declarations for the matching return to A. Flag a missing return only when B's declarations are available. Name both URLs and the missing code.
+3. Flag conflicting destinations for one locale. If response evidence is available, mark broken pages, redirect targets, indexing restrictions and unexpected canonical choices separately. Do not infer the final status of a URL from markup alone.
 
-2. Separate technical eligibility, observed index status, query visibility and AI citation. Record source, time and device for each. Keep an authorised console country report distinct from a genuinely local observation. Never infer IP location from query language. Mark missing access unknown.
+For example, a French guide names itself and its Italian translation. The Italian guide lists only itself. Hold the pair for correction. Add the French alternate on the Italian guide and verify both directions in the next export.
 
-3. Prioritise wrong targets and indexing blockers before translation quality or click-through. Compare like-for-like windows after each change. Keep release readiness separate from measured reach.
+Report what can ship, what needs a correction and what could not be inspected. Treat search visibility as a separate question. Without country-level performance data, leave regional reach unknown even for a complete map.
 
-## Deliver
-
-Return one row per market with blocker, smallest fix, owner, retest and confidence. Mark ready only against explicit criteria. Do not edit pages, submit URLs, manufacture visits or request credentials. No ranking guarantees.
-
-## Worked example
-
-English links to Spanish, but Spanish has no alternate back. Is the rollout ready?
-
-Flag the missing return link and retest the pair before accepting language routing.
-
-**Boundary case** — No country report is available. Leave regional reach unknown even after technical checks pass.
+<!-- SPDX-License-Identifier: MPL-2.0
+This Source Code Form is subject to the terms of the Mozilla Public
+License, v. 2.0. If a copy of the MPL was not distributed with this
+file, You can obtain one at https://mozilla.org/MPL/2.0/.
+-->

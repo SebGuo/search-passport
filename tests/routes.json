@@ -81,6 +81,6 @@
     "reject": "Two markets returned my page, one showed zero results and one timed out. What is coverage?",
     "reject_zh": "两个市场搜到，一个明确无结果，一个超时，覆盖率怎么算？",
     "route_instead": "global-search-radar",
-    "sha256": "f01d7d97cf3faa48e8df1391f0b1d6b3996fbec4b5e178247de965f16e597dae"
+    "sha256": "3a233140d81e8bf58adfe212f8b65c75595f486cae143e8e707e62a9e08710df"
   }
 ]

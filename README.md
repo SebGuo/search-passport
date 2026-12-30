@@ -34,7 +34,7 @@ Report 2/3 comparable searches if controls match and one unavailable.
 ## Install one skill
 
 ```sh
-npx skills add SebGuo/search-passport --skill global-search-radar
+npx skills add SebGuo/search-passport --skill search-passport
 ```
 
 Replace the slug with any linked name. Alternatively, copy its folder into `.agents/skills/` and start a fresh session with redacted input. Run `python3 tests/check.py` to verify files. Grade agent responses separately.
@@ -42,3 +42,7 @@ Replace the slug with any linked name. Alternatively, copy its folder into `.age
 [Sebastian Guo](https://sebguo.github.io/profile/) · [All collections](https://github.com/SebGuo/fintech-agent-skills) · [Test prompts](tests/routes.json)
 
 I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
+
+## License for the free skill
+
+The [free search-passport instructions](skills/search-passport/SKILL.md) are available under the [Mozilla Public License 2.0](skills/search-passport/LICENSE). This grant applies only to that file. It does not cover the Pro product, other skills, or earlier versions without the notice.
